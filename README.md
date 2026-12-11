@@ -1,2 +1,3 @@
-# pet-shop-casa-de-racoes-estimacao-eca84c
-Pet Shop em Vila das Industrias, Tupã - site oficial
+# Pet Shop | Casa de Rações | Estimacão
+
+Site gerado com dados publicos do Google Maps. Layout: Pet shop.
